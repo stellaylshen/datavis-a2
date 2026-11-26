@@ -1,20 +1,22 @@
-# DataVis Assignment 2
+# Data Visualization — Assignment 2
 
-This repository contains the bare-bones files to start up and solve the second assignment of the DataVis course at TU Dresden. 
+## Author
+Stella Yee-Lu Shen
 
-It also contains the sample cars.csv dataset -- remember, it contains some errors! 
+## Visual Variables
+- X-position: Horsepower
+- Y-position: City MPG
+- Color: Vehicle type
+- Circle size: Retail price
 
-## Local development: 
-Pre-requisite: [Node.js](https://nodejs.org/en). Install `serve` using: 
-> npm install serve --global 
+## Interaction
+- Hover over a data point to display a tooltip.
+- Click on a data point to display detailed vehicle information.
 
-And start the application using 
-> serve -p 8000 
+## Data Preprocessing
+Invalid values and an implausible city MPG value of 1000 were excluded from the visualization.
 
-You should then be able to see your website at [http://localhost:8000](http://localhost:8000). 
+## AI Assistance
+ChatGPT was used to assist with D3.js implementation, debugging, understanding visualization concepts and drafting written explanations.
 
-*Note:* feel free to explore other development environments such as [Vite](https://vite.dev/), [Flask (python)](https://flask.palletsprojects.com/en/stable/), etc. 
-
-## Debugging: 
-Feel free to make extensive use of your browser's development tools! 
-In chrome-based browsers, you can simply use Ctrl+J to open the browser console, which will show all the `console.log` and similar that you write in the code. 
+The step-by-step guidance helped me understand how data binding, scales, visual variables and interactive events work in D3.js. Testing each implementation step in the browser also helped me identify and resolve errors.
